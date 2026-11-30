@@ -115,10 +115,10 @@ S1 = [
             sql("MemoRepository.INSERT_MEMO", "메모 작성"),
         ]),
     ]),
-    ("내 평가", "GET /evaluations", "김직수 (평가자, 25-0001)", [
+    ("내 평가", "GET /evaluations", "한도윤 (평가자, 25-0001)", [
         ("화면 열기", None, [sql("EvaluationRepository.FIND_MY_EVALUATIONS", "내가 평가자인 PM·동료 평가")]),
     ]),
-    ("평가 화면", "GET /evaluations/{evalId}", "김직수 (예: 평가 1495)", [
+    ("평가 화면", "GET /evaluations/{evalId}", "한도윤 (예: 평가 1495)", [
         ("[작성] (화면 열기)", None, [
             sql("EvaluationRepository.FIND_MY_EVALUATION", "평가 한 건 (내가 평가자인지)"),
             sql("EvaluationRepository.FIND_QUESTIONS", "평가구분에 맞는 문항과 입력한 점수"),
@@ -184,7 +184,7 @@ S2 = [
             sql("ReplacementRepository.INSERT_REQUEST", "교체 요청 등록 ('접수')"),
         ]),
     ]),
-    ("교체 요청 수용", "GET /replacements/{id}/accept", "이현규 (예: 요청 10, 후임 김지원)", [
+    ("교체 요청 수용", "GET /replacements/{id}/accept", "이현규 (예: 요청 10, 후임 조민경)", [
         ("[수용] (화면 열기)", None, [
             sql("ReplacementRepository.FIND_REQUEST_DETAIL", "요청 한 건"),
             sql("ReplacementRepository.FIND_SUCCESSOR_CANDIDATES", "후임 후보 (투입 중 아님, 발주처 지명·제외 표시)"),
@@ -228,7 +228,7 @@ S2 = [
             sql("DesignationRepository.RELEASE_DESIGNATION", "해제일자 = 오늘 (행은 지우지 않음)"),
         ]),
     ]),
-    ("인력 배정", "GET /staffing?prjId=", "이현규 (예: P26-011, 조민경)", [
+    ("인력 배정", "GET /staffing?prjId=", "이현규 (예: P26-011, 최규찬)", [
         ("화면 열기", None, [sql("DesignationRepository.FIND_STAFFING_PROJECTS", "진행/지연 프로젝트")]),
         ("① 프로젝트 선택", None, [
             sql("DesignationRepository.FIND_STAFFING_PROJECTS", "고른 프로젝트 확인"),

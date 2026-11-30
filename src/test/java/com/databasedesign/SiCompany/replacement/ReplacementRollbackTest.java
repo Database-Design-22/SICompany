@@ -27,8 +27,8 @@ import com.databasedesign.SiCompany.replacement.ReplacementDtos.SuccessorCandida
 @SpringBootTest
 class ReplacementRollbackTest {
 
-    private static final int REQUEST_ID = 10;      // P26-007 조민경(17-0001) 교체 요청
-    private static final int TARGET_HIST_ID = 334; // 조민경의 P26-007 투입 이력
+    private static final int REQUEST_ID = 10;      // P26-007 최규찬(17-0001) 교체 요청
+    private static final int TARGET_HIST_ID = 334; // 최규찬의 P26-007 투입 이력
 
     @Autowired
     private ReplacementService replacementService;
